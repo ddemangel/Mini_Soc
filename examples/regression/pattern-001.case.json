@@ -1,0 +1,18 @@
+{
+  "expected": "outside",
+  "failures": [
+    [
+      180000000,
+      "password"
+    ],
+    [
+      120000000,
+      "password"
+    ],
+    [
+      60000000,
+      "password"
+    ]
+  ],
+  "schema": "minisoc.case.v1"
+}

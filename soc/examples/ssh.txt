@@ -1,0 +1,60 @@
+2026-01-06T09:15:00+00:00 bastion-a sshd[1000]: Failed password for analyst from 192.0.2.1 port 35000 ssh2
+2026-01-06T09:15:20+00:00 bastion-a sshd[1001]: Failed password for analyst from 192.0.2.1 port 35001 ssh2
+2026-01-06T09:15:45+00:00 bastion-a sshd[1002]: Failed password for analyst from 192.0.2.1 port 35002 ssh2
+2026-01-06T09:16:15+00:00 bastion-a sshd[1003]: Accepted publickey for deploy from 192.0.2.1 port 35003 ssh2
+2026-01-06T09:30:00+00:00 bastion-a sshd[1004]: Failed publickey for casey from 2001:db8::2 port 35004 ssh2
+2026-01-06T09:30:06+00:00 bastion-a sshd[1005]: Failed publickey for casey from 2001:db8::2 port 35005 ssh2
+2026-01-06T09:30:16+00:00 bastion-a sshd[1006]: Failed publickey for casey from 2001:db8::2 port 35006 ssh2
+2026-01-06T09:30:24+00:00 bastion-a sshd[1007]: Failed publickey for casey from 2001:db8::2 port 35007 ssh2
+2026-01-06T09:30:56+00:00 bastion-a sshd[1008]: Accepted publickey for casey from 2001:db8::2 port 35008 ssh2
+2026-01-06T09:45:00+00:00 bastion-a sshd[1009]: Failed password for sam from 192.0.2.3 port 35009 ssh2
+2026-01-06T09:45:12+00:00 bastion-a sshd[1010]: Failed password for sam from 192.0.2.3 port 35010 ssh2
+2026-01-06T09:45:24+00:00 bastion-a sshd[1011]: Failed password for sam from 192.0.2.3 port 35011 ssh2
+2026-01-06T09:45:36+00:00 bastion-a sshd[1012]: Failed password for sam from 192.0.2.3 port 35012 ssh2
+2026-01-06T09:45:48+00:00 bastion-a sshd[1013]: Failed password for sam from 192.0.2.3 port 35013 ssh2
+2026-01-06T09:46:00+00:00 bastion-a sshd[1014]: Failed password for sam from 192.0.2.3 port 35014 ssh2
+2026-01-06T09:46:30+00:00 bastion-a sshd[1015]: Failed password for sam from 192.0.2.3 port 35015 ssh2
+2026-01-06T09:48:55+00:00 bastion-a sshd[1016]: Accepted publickey for sam from 192.0.2.3 port 35016 ssh2
+2026-01-06T10:00:00+00:00 bastion-a sshd[1017]: Failed keyboard-interactive/pam for support from 192.0.2.4 port 35017 ssh2
+2026-01-06T10:00:15+00:00 bastion-a sshd[1018]: Failed keyboard-interactive/pam for support from 192.0.2.4 port 35018 ssh2
+2026-01-06T10:00:30+00:00 bastion-a sshd[1019]: Failed keyboard-interactive/pam for support from 192.0.2.4 port 35019 ssh2
+2026-01-06T10:00:45+00:00 bastion-a sshd[1020]: Failed keyboard-interactive/pam for support from 192.0.2.4 port 35020 ssh2
+2026-01-06T10:01:00+00:00 bastion-a sshd[1021]: Failed keyboard-interactive/pam for support from 192.0.2.4 port 35021 ssh2
+2026-01-06T10:04:16+00:00 bastion-a sshd[1022]: Accepted publickey for robin from 192.0.2.4 port 35022 ssh2
+2026-01-06T10:15:00+00:00 bastion-b sshd[1023]: Failed password for dana from 192.0.2.5 port 35023 ssh2
+2026-01-06T10:15:11+00:00 bastion-b sshd[1024]: Failed password for dana from 192.0.2.5 port 35024 ssh2
+2026-01-06T10:15:22+00:00 bastion-b sshd[1025]: Failed password for dana from 192.0.2.5 port 35025 ssh2
+2026-01-06T10:15:33+00:00 bastion-b sshd[1026]: Failed password for dana from 192.0.2.5 port 35026 ssh2
+2026-01-06T10:15:44+00:00 bastion-b sshd[1027]: Failed password for dana from 192.0.2.5 port 35027 ssh2
+2026-01-06T10:15:55+00:00 bastion-b sshd[1028]: Failed password for dana from 192.0.2.5 port 35028 ssh2
+2026-01-06T10:16:06+00:00 bastion-b sshd[1029]: Failed password for dana from 192.0.2.5 port 35029 ssh2
+2026-01-06T10:16:17+00:00 bastion-b sshd[1030]: Failed password for dana from 192.0.2.5 port 35030 ssh2
+2026-01-06T10:16:28+00:00 bastion-b sshd[1031]: Failed password for dana from 192.0.2.5 port 35031 ssh2
+2026-01-06T10:16:33+00:00 bastion-b sshd[1032]: Accepted publickey for dana from 192.0.2.5 port 35032 ssh2
+2026-01-06T10:30:01+00:00 bastion-a sshd[1033]: Accepted publickey for alex from 192.0.2.6 port 35033 ssh2
+2026-01-06T10:30:30+00:00 bastion-a sshd[1034]: Accepted publickey for alex from 192.0.2.6 port 35034 ssh2
+2026-01-06T10:31:30+00:00 bastion-a sshd[1035]: Accepted publickey for alex from 192.0.2.6 port 35035 ssh2
+2026-01-06T10:32:00+00:00 bastion-a sshd[1036]: Accepted publickey for alex from 192.0.2.6 port 35036 ssh2
+2026-01-06T10:45:00+00:00 bastion-b sshd[1037]: Failed password for jen from 192.0.2.1 port 35037 ssh2
+2026-01-06T10:45:30+00:00 bastion-b sshd[1038]: Failed password for jen from 192.0.2.1 port 35038 ssh2
+2026-01-06T10:45:48+00:00 bastion-b sshd[1039]: Accepted publickey for jen from 192.0.2.1 port 35039 ssh2
+2026-01-06T11:00:00+00:00 bastion-a sshd[1040]: Failed password for invalid user guest from 192.0.2.8 port 35040 ssh2
+2026-01-06T11:00:10+00:00 bastion-a sshd[1041]: Failed password for invalid user guest from 192.0.2.8 port 35041 ssh2
+2026-01-06T11:00:20+00:00 bastion-a sshd[1042]: Failed password for invalid user guest from 192.0.2.8 port 35042 ssh2
+2026-01-06T11:00:30+00:00 bastion-a sshd[1043]: Failed password for invalid user guest from 192.0.2.8 port 35043 ssh2
+2026-01-06T11:00:40+00:00 bastion-a sshd[1044]: Failed password for invalid user guest from 192.0.2.8 port 35044 ssh2
+2026-01-06T11:00:50+00:00 bastion-a sshd[1045]: Failed password for invalid user guest from 192.0.2.8 port 35045 ssh2
+2026-01-06T11:01:00+00:00 bastion-a sshd[1046]: Failed password for invalid user guest from 192.0.2.8 port 35046 ssh2
+2026-01-06T11:01:10+00:00 bastion-a sshd[1047]: Failed password for invalid user guest from 192.0.2.8 port 35047 ssh2
+2026-01-06T11:01:20+00:00 bastion-a sshd[1048]: Failed password for invalid user guest from 192.0.2.8 port 35048 ssh2
+2026-01-06T11:01:30+00:00 bastion-a sshd[1049]: Failed password for invalid user guest from 192.0.2.8 port 35049 ssh2
+2026-01-06T11:01:40+00:00 bastion-a sshd[1050]: Failed password for invalid user guest from 192.0.2.8 port 35050 ssh2
+2026-01-06T11:15:00+00:00 bastion-a sshd[1051]: Failed password for lin from 192.0.2.9 port 35051 ssh2
+2026-01-06T11:16:00+00:00 bastion-a sshd[1052]: Accepted publickey for lin from 192.0.2.9 port 35052 ssh2
+2026-01-06T11:16:10+00:00 bastion-a sshd[1053]: Accepted publickey for lin from 192.0.2.9 port 35053 ssh2
+2026-01-06T11:17:00+00:00 bastion-a sshd[1054]: Accepted publickey for lin from 192.0.2.9 port 35054 ssh2
+2026-01-06T11:18:10+00:00 bastion-a sshd[1055]: Accepted publickey for lin from 192.0.2.9 port 35055 ssh2
+2026-01-06T11:21:00+00:00 bastion-a sshd[1056]: Accepted publickey for lin from 192.0.2.9 port 35056 ssh2
+2026-01-06T11:21:40+00:00 bastion-a sshd[1057]: Accepted publickey for lin from 192.0.2.9 port 35057 ssh2
+2026-01-06T11:23:00+00:00 bastion-a sshd[1058]: Accepted publickey for lin from 192.0.2.9 port 35058 ssh2
+2026-01-06T11:23:20+00:00 bastion-a sshd[1059]: Accepted publickey for lin from 192.0.2.9 port 35059 ssh2

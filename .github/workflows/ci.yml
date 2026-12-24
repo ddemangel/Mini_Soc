@@ -1,0 +1,51 @@
+name: Replay checks
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.11', '3.12', '3.13', '3.14']
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -v
+      - name: Exercise local action with synthetic cases
+        uses: ./
+        with:
+          policy: soc/examples/revised.json
+          cases: examples/regression
+      - name: Install and run outside the checkout
+        run: |
+          python -m pip install --no-deps .
+          cd "$RUNNER_TEMP"
+          mini-soc demo --out demo
+          cat demo/summary.md >> "$GITHUB_STEP_SUMMARY"
+
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ruff==0.17.8 coverage==7.18.0
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: python -m coverage run -m unittest discover
+      - run: python -m coverage report --fail-under=90
+      - run: node --check soc/assets/review.js

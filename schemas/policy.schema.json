@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MiniSOC Replay SSH policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["maxretry", "findtime", "bantime", "methods"],
+  "properties": {
+    "maxretry": {"type": "integer", "minimum": 1, "maximum": 10000},
+    "findtime": {"description": "Inclusive lookback in seconds", "type": "integer", "minimum": 1, "maximum": 31536000},
+    "bantime": {"description": "Block duration in seconds", "type": "integer", "minimum": 1, "maximum": 31536000},
+    "methods": {
+      "type": "array", "uniqueItems": true, "minItems": 1,
+      "items": {"enum": ["password", "publickey", "keyboard-interactive", "other"]}
+    }
+  }
+}

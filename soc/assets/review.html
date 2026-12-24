@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="@@LANG@@">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MiniSOC Replay</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="brand">
+    <svg aria-hidden="true" viewBox="0 0 36 36" width="36" height="36">
+      <rect width="36" height="36" rx="10" fill="#4034ca"/>
+      <path d="M7 11h5c6 0 7 14 13 14h3" stroke="#9cfcde" fill="none" stroke-width="3.6"/>
+      <path d="M7 25h5c6 0 7-14 13-14h3" stroke="white" fill="none" stroke-width="3.6"/>
+    </svg>
+    <div>MiniSOC <span>Replay</span></div>
+  </div>
+  <span id="mode" class="mode"></span>
+  <div class="actions">
+    <span class="offline"><i></i><span data-i="offline"></span></span>
+    <div class="lang"><button lang="en" id="en">EN</button><button lang="fr" id="fr">FR</button></div>
+    <button class="border" id="print" type="button">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 6V2h10v4M5 14H2V6h16v8h-3M5 11h10v7H5zM14 8.5h1"/></svg>
+      <span data-i="print"></span>
+    </button>
+  </div>
+</div></header>
+<main class="wrap">
+  <noscript>Enable JavaScript for the offline viewer. See summary.md for the text report. Activez JavaScript ou ouvrez le résumé Markdown.</noscript>
+  <section class="headline">
+    <div><h1 data-i="title"></h1><p id="subtitle"></p></div>
+    <button id="focus" type="button"></button>
+  </section>
+  <div id="warning" hidden></div>
+  <div class="grid">
+    <section class="card flow-card">
+      <div class="row"><h2 data-i="movement"></h2><span class="delta" id="delta"></span></div>
+      <div id="flow" class="flow">
+        <div class="axis" id="left"></div>
+        <svg id="chart" role="img" viewBox="0 0 400 160" preserveAspectRatio="none"></svg>
+        <div class="axis" id="right"></div>
+      </div>
+      <div class="legend" id="legend"></div>
+    </section>
+    <section class="card matrix">
+      <div class="row"><h2 data-i="policies"></h2><button class="link" id="json">JSON ↓</button></div>
+      <table id="policies"></table>
+      <details id="methods"><summary data-i="methods"></summary><div id="method-list"></div></details>
+    </section>
+  </div>
+  <section class="card evidence" id="evidence">
+    <div class="row section-heading">
+      <h2><span data-i="evidence"></span> <span class="counter" id="total"></span></h2>
+      <div class="filters">
+        <label><input id="protected" type="checkbox"> <span data-i="priority"></span></label>
+        <select id="category" aria-label="Filter"></select>
+      </div>
+    </div>
+    <div class="split">
+      <div id="events" class="events"></div>
+      <div class="details" id="detail" aria-live="polite"></div>
+    </div>
+    <div class="sample" id="sample"></div>
+  </section>
+  <details class="card coverage" id="coverage">
+    <summary><b data-i="coverage"></b><span id="stats"></span></summary>
+    <div id="counts"></div><p data-i="privacy"></p>
+  </details>
+  <footer><p data-i="caveat"></p><span id="version"></span></footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

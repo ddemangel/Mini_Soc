@@ -1,0 +1,21 @@
+name: MiniSOC Replay
+description: Check a proposed SSH policy against reviewed login regression cases
+branding:
+  icon: shield
+  color: blue
+inputs:
+  policy:
+    description: Workspace-relative path to the proposed JSON policy
+    required: true
+  cases:
+    description: Workspace-relative directory containing reviewed .case.json files
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Check SSH access regression cases
+      shell: bash
+      env:
+        REPLAY_POLICY: ${{ inputs.policy }}
+        REPLAY_CASES: ${{ inputs.cases }}
+      run: python3 -I "$GITHUB_ACTION_PATH/tools/guard_action.py"

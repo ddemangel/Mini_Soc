@@ -1,0 +1,18 @@
+{
+  "expected": "outside",
+  "failures": [
+    [
+      180000000,
+      "publickey"
+    ],
+    [
+      120000000,
+      "publickey"
+    ],
+    [
+      60000000,
+      "publickey"
+    ]
+  ],
+  "schema": "minisoc.case.v1"
+}

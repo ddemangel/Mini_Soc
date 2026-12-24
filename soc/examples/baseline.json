@@ -1,0 +1,6 @@
+{
+  "maxretry": 5,
+  "findtime": 300,
+  "bantime": 600,
+  "methods": ["password", "publickey", "keyboard-interactive", "other"]
+}
